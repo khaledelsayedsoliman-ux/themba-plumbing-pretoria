@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://khaledelsayedsoliman-ux.github.io/themba-plumbing-pretoria/sitemap.xml
